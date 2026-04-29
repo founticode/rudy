@@ -1,0 +1,317 @@
+﻿[  {
+    "id": 1,
+    "title": "Abstract Study #1",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-1.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 2,
+    "title": "Abstract Study #2",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-2.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€693",
+    "isPersonalized": false
+  },  {
+    "id": 3,
+    "title": "Abstract Study #3",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-3.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 4,
+    "title": "Abstract Study #4",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-4.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€506",
+    "isPersonalized": false
+  },  {
+    "id": 5,
+    "title": "Abstract Study #5",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-5.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 6,
+    "title": "Abstract Study #6",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-6.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€344",
+    "isPersonalized": false
+  },  {
+    "id": 7,
+    "title": "Abstract Study #7",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-7.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 8,
+    "title": "Abstract Study #8",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-8.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€476",
+    "isPersonalized": false
+  },  {
+    "id": 9,
+    "title": "Abstract Study #9",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-9.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 10,
+    "title": "Abstract Study #10",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-10.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€693",
+    "isPersonalized": false
+  },  {
+    "id": 11,
+    "title": "Abstract Study #11",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-11.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 12,
+    "title": "Abstract Study #12",
+    "category": "Abstract",
+    "image": "images/artworks/abstract/abstract-12.jpeg",
+    "description": "A professional piece from the abstract collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€557",
+    "isPersonalized": false
+  },  {
+    "id": 13,
+    "title": "Portraits Study #1",
+    "category": "Portraits",
+    "image": "images/artworks/portraits/portraits-1.jpeg",
+    "description": "A professional piece from the portraits collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 14,
+    "title": "Portraits Study #2",
+    "category": "Portraits",
+    "image": "images/artworks/portraits/portraits-2.jpeg",
+    "description": "A professional piece from the portraits collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€604",
+    "isPersonalized": false
+  },  {
+    "id": 15,
+    "title": "Portraits Study #3",
+    "category": "Portraits",
+    "image": "images/artworks/portraits/portraits-3.jpeg",
+    "description": "A professional piece from the portraits collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 16,
+    "title": "Portraits Study #4",
+    "category": "Portraits",
+    "image": "images/artworks/portraits/portraits-4.jpeg",
+    "description": "A professional piece from the portraits collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€755",
+    "isPersonalized": false
+  },  {
+    "id": 17,
+    "title": "Portraits Study #5",
+    "category": "Portraits",
+    "image": "images/artworks/portraits/portraits-5.jpeg",
+    "description": "A professional piece from the portraits collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 18,
+    "title": "Portraits Study #6",
+    "category": "Portraits",
+    "image": "images/artworks/portraits/portraits-6.jpeg",
+    "description": "A professional piece from the portraits collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€675",
+    "isPersonalized": false
+  },  {
+    "id": 19,
+    "title": "Portraits Study #7",
+    "category": "Portraits",
+    "image": "images/artworks/portraits/portraits-7.jpeg",
+    "description": "A professional piece from the portraits collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 20,
+    "title": "Sketches Study #1",
+    "category": "Sketches",
+    "image": "images/artworks/sketches/sketches-1.jpeg",
+    "description": "A professional piece from the sketches collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€349",
+    "isPersonalized": true
+  },  {
+    "id": 21,
+    "title": "Sketches Study #2",
+    "category": "Sketches",
+    "image": "images/artworks/sketches/sketches-2.jpeg",
+    "description": "A professional piece from the sketches collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": true
+  },  {
+    "id": 22,
+    "title": "Sketches Study #3",
+    "category": "Sketches",
+    "image": "images/artworks/sketches/sketches-3.jpeg",
+    "description": "A professional piece from the sketches collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€750",
+    "isPersonalized": true
+  },  {
+    "id": 23,
+    "title": "Sketches Study #4",
+    "category": "Sketches",
+    "image": "images/artworks/sketches/sketches-4.jpeg",
+    "description": "A professional piece from the sketches collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": true
+  },  {
+    "id": 24,
+    "title": "Sketches Study #5",
+    "category": "Sketches",
+    "image": "images/artworks/sketches/sketches-5.jpeg",
+    "description": "A professional piece from the sketches collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€576",
+    "isPersonalized": true
+  },  {
+    "id": 25,
+    "title": "Nature Study #1",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-1.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 26,
+    "title": "Nature Study #2",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-2.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€475",
+    "isPersonalized": false
+  },  {
+    "id": 27,
+    "title": "Nature Study #3",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-3.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 28,
+    "title": "Nature Study #4",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-4.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€542",
+    "isPersonalized": false
+  },  {
+    "id": 29,
+    "title": "Nature Study #5",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-5.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 30,
+    "title": "Nature Study #6",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-6.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€799",
+    "isPersonalized": false
+  },  {
+    "id": 31,
+    "title": "Nature Study #7",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-7.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 32,
+    "title": "Nature Study #8",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-8.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€449",
+    "isPersonalized": false
+  },  {
+    "id": 33,
+    "title": "Nature Study #9",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-9.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  },  {
+    "id": 34,
+    "title": "Nature Study #10",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-10.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": true,
+    "price": "€309",
+    "isPersonalized": false
+  },  {
+    "id": 35,
+    "title": "Nature Study #11",
+    "category": "Nature",
+    "image": "images/artworks/nature/nature-11.jpeg",
+    "description": "A professional piece from the nature collection, exploring unique perspectives and colors.",
+    "forSale": false,
+    "price": null,
+    "isPersonalized": false
+  }]
+

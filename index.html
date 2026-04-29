@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roudaina's Art | Visual Artist Portfolio</title>
+    <meta name="description" content="Official portfolio of Roudaina EL HAIK, a visual artist selling emotions through art. Explore portraits, abstract pieces, and personalized sketches.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon_transparent.png">
+</head>
+<body class="loading">
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <span class="loader-text">Roudaina's Art</span>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#hero">
+                    <img src="images/logo_transparent.png" alt="Roudaina's Art Logo" id="main-logo" class="logo-pro">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg-parallax" style="background-image: url('images/hero-bg.png');"></div>
+        <div class="hero-art-glow"></div>
+        <div class="hero-content" data-aos="zoom-out">
+            <h1 class="artist-name">Roudaina EL HAIK</h1>
+            <p class="tagline">I sell emotions through art</p>
+            <div class="hero-btns">
+                <a href="#gallery" class="cta-button primary">View Gallery</a>
+                <a href="#contact" class="cta-button secondary">Inquire</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="art-blob blob-1"></div>
+        <div class="container">
+            <h2 class="section-title">Art Gallery</h2>
+            
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="Portraits">Portraits</button>
+                <button class="filter-btn" data-filter="Abstract">Abstract</button>
+                <button class="filter-btn" data-filter="Nature">Nature</button>
+                <button class="filter-btn" data-filter="Sketches">Sketches</button>
+            </div>
+
+            <!-- Grid -->
+            <div id="artwork-grid" class="artwork-grid">
+                <!-- Skeleton Loader -->
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="art-blob blob-2"></div>
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About the Artist</h2>
+                <p id="about-text">
+                    I am Roudaina EL HAIK, a self-taught artist from a small city in the north of
+                    Morocco. Since childhood, drawing has always been part of who I am. Over the
+                    years, I have developed my skills through curiosity, practice, and passion. I am still
+                    exploring different artistic styles, which is reflected in my work. Experimenting
+                    with various techniques helps me discover my artistic identity and what I express
+                    best through art.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Artistic Services</h2>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">🎨</div>
+                    <h3>Fine Art</h3>
+                    <p>Exclusive original pieces crafted with emotion and premium materials.</p>
+                    <ul>
+                        <li>Custom Portraits</li>
+                        <li>Abstract Collections</li>
+                        <li>Nature & Landscapes</li>
+                        <li>Personalized Sketches</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" style="transition-delay: 0.2s;">
+                    <div class="service-icon">✒️</div>
+                    <h3>Creative Design</h3>
+                    <p>Bringing artistic vision to your brand and digital presence.</p>
+                    <ul>
+                        <li>Logo Design & Identity</li>
+                        <li>Premium Branding</li>
+                        <li>Artistic Posters & Flyers</li>
+                        <li>Custom Illustrations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Roudaina's Art</div>
+                <p>"I sell emotions through art"</p>
+                <div class="footer-socials">
+                    <a href="https://instagram.com" target="_blank">Instagram</a>
+                    <a href="mailto:roudainaartdxb@gmail.com">Email</a>
+                    <a href="https://wa.me/971561017189" target="_blank">WhatsApp</a>
+                </div>
+                <div class="footer-copy">
+                    &copy; 2026 Roudaina EL HAIK. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="artwork-modal" class="modal">
+        <div class="modal-controls">
+            <span class="close-modal">&times;</span>
+        </div>
+        <button class="modal-nav prev" id="modal-prev">&#10094;</button>
+        <button class="modal-nav next" id="modal-next">&#10095;</button>
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modal-img" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-info-header">
+                        <h3 id="modal-title"></h3>
+                        <span class="modal-flourish">❦</span>
+                    </div>
+                    <p id="modal-category" class="category-badge"></p>
+                    <p id="modal-desc"></p>
+                    <p id="modal-status"></p>
+                    <p id="modal-price"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100
+      });
+    </script>
+    <script src="js/main.js"></script>
+    <a href="#" class="back-to-top" id="backToTop">↑</a>
+</body>
+</html>
